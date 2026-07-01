@@ -1,0 +1,58 @@
+[
+  {
+    "path": "concepts/mcp-overview.md",
+    "title": "Model Context Protocol Overview",
+    "type": "concept",
+    "description": "MCP enables standardized communication between AI agents, tools, services, and external resources.",
+    "tags": "[mcp, interoperability, agentic-ai]"
+  },
+  {
+    "path": "risks/mcp-security-risks.md",
+    "title": "MCP Security Risks",
+    "type": "risk",
+    "description": "Security risks include weak access control, insecure serialization, session misuse, poor approvals, weak logging, and tool poisoning.",
+    "tags": "[mcp, security, risk, prompt-injection]"
+  },
+  {
+    "path": "sources/CSI_MCP_SECURITY.md",
+    "title": "Csi Mcp Security",
+    "type": "source",
+    "description": "Extracted source notes from CSI_MCP_SECURITY.pdf",
+    "tags": "[mcp, pdf-source]"
+  },
+  {
+    "path": "sources/mcp-strategies.md",
+    "title": "Mcp Strategies",
+    "type": "source",
+    "description": "Extracted source notes from mcp-strategies.pdf",
+    "tags": "[mcp, pdf-source]"
+  },
+  {
+    "path": "sources/WJARR-2025-1401.md",
+    "title": "Wjarr 2025 1401",
+    "type": "source",
+    "description": "Extracted source notes from WJARR-2025-1401.pdf",
+    "tags": "[mcp, pdf-source]"
+  },
+  {
+    "path": "strategies/mcp-governance-strategy.md",
+    "title": "MCP Governance Strategy",
+    "type": "strategy",
+    "description": "Governance covers token isolation, authorization, rate limiting, operational metrics, and lifecycle control.",
+    "tags": "[mcp, governance, authorization, observability]"
+  },
+  {
+    "path": "strategies/mcp-hosting-strategy.md",
+    "title": "MCP Hosting Strategy",
+    "type": "strategy",
+    "description": "MCP servers can be hosted locally, remotely, or behind a gateway depending on governance and operational requirements.",
+    "tags": "[mcp, hosting, gateway, architecture]"
+  },
+  {
+    "path": "strategies/mcp-tool-design-strategy.md",
+    "title": "MCP Tool Design Strategy",
+    "type": "strategy",
+    "description": "Design MCP tools around user workflows with clear schemas, balanced granularity, and deterministic execution.",
+    "tags": "[mcp, tool-design, schemas, workflow]"
+  }
+]
